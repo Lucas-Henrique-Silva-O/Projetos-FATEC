@@ -24,7 +24,7 @@ public class CrudMenuCsv {
                 case 2 -> atualizarRegistro();
                 case 3 -> removerRegistro();
                 case 4 -> {
-                    JOptionPane.showMessageDialog(null, "FIM!");
+                    JOptionPane.showMessageDialog(null, "ENCERRAMENTO!");
                     System.exit(0);
                 }
                 default -> JOptionPane.showMessageDialog(null, "Opção inválida.");
